@@ -385,12 +385,13 @@
   <button type="button" id="musicBtn" class="music-btn" aria-label="Toggle sound">🔇</button>
 
   <div class="fireflies" id="fireflies"></div>
+
   <div class="stage">
     <!-- STEP 1: ENVELOPE -->
     <div class="envelope-wrapper" id="envelope">
       <div class="envelope-back"></div>
       <div class="envelope-card-preview">
-        <video src="front.mp4" muted playsinline preload="metadata"></video>
+        <video src="front.mp4" muted playsinline webkit-playsinline preload="auto"></video>
       </div>
 
       <!-- Forest Green Envelope Pocket -->
@@ -417,14 +418,14 @@
         
         <!-- INSIDE BOTTOM: HER ANIMATED WRITING VIDEO -->
         <div class="inside-bottom">
-          <video id="insideVideo" src="inside.mp4" muted playsinline preload="auto"></video>
+          <video id="insideVideo" src="inside.mp4" muted playsinline webkit-playsinline preload="auto"></video>
           <button type="button" class="replay-btn" id="replayInside" aria-label="Replay writing">↻</button>
         </div>
 
         <!-- TURNING COVER (FRONT ANIMATION + INSIDE TOP GREETING) -->
         <div class="card-leaf">
           <div class="leaf-front">
-            <video id="frontVideo" src="front.mp4" muted playsinline preload="auto"></video>
+            <video id="frontVideo" src="front.mp4" muted playsinline webkit-playsinline preload="auto"></video>
             <button type="button" class="replay-btn" id="replayFront" aria-label="Replay front">↻</button>
           </div>
           <div class="leaf-back">
@@ -438,6 +439,7 @@
   </div>
 
   <div class="hint" id="hintText">Tap the envelope to open</div>
+
   <script>
     const envelope = document.getElementById('envelope');
     const cardContainer = document.getElementById('cardContainer');
